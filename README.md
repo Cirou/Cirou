@@ -9,7 +9,7 @@
 
 <p align="center">
   <b>Simple, polished, fun to play.</b><br>
-  Independent mobile games for Android and iOS, made in Italy.
+  Independent mobile games for Android, made in Italy.
 </p>
 
 <p align="center">
