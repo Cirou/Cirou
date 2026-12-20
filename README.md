@@ -51,6 +51,32 @@
   </tr>
 </table>
 
+## Other projects
+
+<table>
+  <tr>
+    <td width="120" align="center">
+      <a href="https://cirou.app/apps/disengage/"><img src="assets/disengage-icon.png" alt="Disengage" width="96"></a>
+    </td>
+    <td>
+      <h3>Disengage</h3>
+      An Android app that puts a short pause between you and the apps that eat your time. Distracting apps open only in timed sessions, within a daily budget, after a countdown that grows each time. No account, no ads, no internet access.<br><br>
+      Kotlin · open source · coming soon to Google Play<br>
+      <a href="https://github.com/Cirou/disengage"><b>Source code</b></a> ·
+      <a href="https://cirou.app/apps/disengage/">Website</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="120" align="center">⚔️</td>
+    <td>
+      <h3>The Miracle Shard — Ultima Online</h3>
+      I develop for <b>The Miracle Shard</b>, an Italian roleplay server for Ultima Online. I work on the server, a RunUO fork moved to .NET 9, and on gameplay systems such as classes and specialisations, combat balance, crafting and dungeon loot, plus the custom ClassicUO client and staff tools.<br><br>
+      C# · .NET 9 · RunUO · ClassicUO<br>
+      <a href="https://www.themiracleshard.com/"><b>Website</b></a>
+    </td>
+  </tr>
+</table>
+
 ## How we make games
 
 - **Small and focused** — one clear idea per game, polished until it feels just right.
@@ -59,7 +85,7 @@
 
 ## Why are the games not open source?
 
-The game projects live in private repositories. This page is the public home of the studio on GitHub: here you'll find what I'm working on and how to reach me.
+The game projects live in private repositories, and so does the Miracle Shard code. This page is the public home of the studio on GitHub: here you'll find what I'm working on and how to reach me.
 
 ## Contact
 
